@@ -1,0 +1,157 @@
+.home-container {
+  background: linear-gradient(135deg, var(--gray-100), var(--gray-200));
+}
+.footer {
+  width: 100%;
+  background: var(--white-85) !important;
+  backdrop-filter: blur(10px);
+  position: fixed;
+  bottom: 0;
+  z-index: 1100;
+  box-shadow: 0 -4px 20px var(--black-5);
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+/* ----------------------------------------------------- */
+.weather-side {
+  width: 300px;
+  border-radius: 25px;
+  -webkit-box-shadow: 0 0 20px -10px var(--black-20);
+  box-shadow: 0 0 20px -10px var(--black-20);
+  -webkit-transition: -webkit-transform 300ms ease;
+  transition: -webkit-transform 300ms ease;
+  -o-transition: transform 300ms ease;
+  transition: transform 300ms ease;
+  transition:
+    transform 300ms ease,
+    -webkit-transform 300ms ease;
+  -webkit-transform: translateZ(0) scale(1.02) perspective(1000px);
+  transform: translateZ(0) scale(1.02) perspective(1000px);
+}
+.weather-side:hover {
+  -webkit-transform: scale(1.1) perspective(1500px) rotateY(10deg);
+  transform: scale(1.1) perspective(1500px) rotateY(10deg);
+}
+.date-container {
+  margin-top: 25px;
+  margin-left: 25px;
+}
+.location {
+  display: inline-block;
+  margin-top: 10px;
+}
+.weather-container {
+  margin-top: 100px;
+  margin-left: 25px;
+}
+.weather-temp {
+  margin: 0;
+  font-weight: 700;
+  font-size: 4em;
+}
+/* ----------------------------------------------------- */
+.ten-days {
+  margin-top: 80px;
+}
+.ten-days .one-day {
+  color: var(--blue-900);
+  background: var(--blue-100);
+  border-radius: 10px;
+  text-align: center;
+  padding-top: 10px;
+  border-bottom: 5px solid var(--gray-200);
+  -webkit-box-shadow: 0 0 20px -10px var(--black-20);
+  box-shadow: 0 0 20px -10px var(--black-20);
+  -webkit-transition: -webkit-transform 300ms ease;
+  transition: -webkit-transform 300ms ease;
+  -o-transition: transform 300ms ease;
+  transition: transform 300ms ease;
+  transition:
+    transform 300ms ease,
+    -webkit-transform 300ms ease;
+  -webkit-transform: translateZ(0) scale(1.02) perspective(1000px);
+  transform: translateZ(0) scale(1.02) perspective(1000px);
+}
+.ten-days .one-day:hover {
+  -webkit-transform: scale(1.1) perspective(1500px);
+  transform: scale(1.1) perspective(1500px);
+}
+
+/* ----------------------------------------------------- */
+.hours .one-hour {
+  color: var(--blue-900);
+  background: var(--blue-100);
+  border-radius: 10px;
+  text-align: center;
+  padding-top: 10px;
+  border-bottom: 5px solid var(--gray-200);
+  -webkit-box-shadow: 0 0 20px -10px var(--black-20);
+  box-shadow: 0 0 20px -10px var(--black-20);
+  -webkit-transition: -webkit-transform 300ms ease;
+  transition: -webkit-transform 300ms ease;
+  -o-transition: transform 300ms ease;
+  transition: transform 300ms ease;
+  transition:
+    transform 300ms ease,
+    -webkit-transform 300ms ease;
+  -webkit-transform: translateZ(0) scale(1.02) perspective(1000px);
+  transform: translateZ(0) scale(1.02) perspective(1000px);
+}
+.hours .one-hour:hover {
+  -webkit-transform: scale(1.1) perspective(1500px);
+  transform: scale(1.1) perspective(1500px);
+}
+.hours .next-btn {
+  width: 100px;
+  height: 100px;
+  background: var(--blue-100);
+  border-radius: 50%;
+}
+/* ----------------------------------------------------- */
+.profile {
+  background-color: var(--gray-200);
+  border-radius: 10px;
+  padding: 10px;
+  padding-bottom: 40px;
+  margin-top: 100px;
+  color: var(--navy-950-36);
+}
+.profile .line-space {
+  background: var(--navy-950-36);
+  padding: 0;
+}
+.drop-box {
+  width: 130px;
+  height: 130px;
+  border: 2px dashed var(--blue-600);
+  background: var(--blue-600-05);
+  padding: 10px;
+  text-align: center;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--blue-600);
+}
+.drop-box:hover {
+  background: var(--blue-600-15);
+  border-color: var(--blue-800);
+  transform: scale(1.05);
+}
+/* ----------------------------------------------------- */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--black-20);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--black-40);
+}
